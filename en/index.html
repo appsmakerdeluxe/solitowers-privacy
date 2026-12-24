@@ -66,7 +66,7 @@
   <div class="card">
     <h1>Privacy Policy</h1>
     <p class="lead">
-      SoliTowers: Tropics runs its core game and stores game progress on your device. The Google Play Free version displays ads via Google AdMob and uses Internet access for ads and consent. The ad SDK may collect and share data with Google as described below.
+      SoliTowers: Tropics runs its core game and stores game progress on your device. The Google Play Free version uses Internet access for ads and consent, and for its optional online leaderboard via Google Play Games Services. SDK data handling is described below.
     </p>
 
     <div class="meta-box">
@@ -86,11 +86,11 @@
 
     <h2>2. Game data and advertising services</h2>
     <p>
-      SoliTowers does not use user accounts and stores game progress and settings locally on your device. The free Google Play version includes Google AdMob and Google's User Messaging Platform (UMP). These SDKs may process advertising, consent, and diagnostic data as described below. The local-storage statement does not apply to data Google processes in connection with advertising.
+      SoliTowers does not use its own user accounts and stores game progress and settings locally on your device. The free Google Play version includes Google AdMob and Google's User Messaging Platform (UMP). These SDKs may process advertising, consent, and diagnostic data as described below. The local-storage statement does not apply to data Google processes in connection with advertising or Play Games Services.
     </p>
     <ul>
-      <li>No user registration, accounts, or social network integrations.</li>
-      <li>The game does not request GPS location permission and does not use user registration.</li>
+      <li>No SoliTowers account registration. Optional platform authentication uses Google Play Games Services; see below.</li>
+      <li>The game does not request GPS location permission or require SoliTowers account registration.</li>
       <li>The game does not use a separate Firebase Analytics, Crashlytics, or Facebook SDK.</li>
       <li>Google AdMob may process the Advertising ID or other device/account identifiers and approximate location derived from IP address as part of its SDK functions; see the "Advertising, data and consent" section below.</li>
     </ul>
@@ -114,7 +114,7 @@
       <li><strong>Audio Settings:</strong> Volume and mute toggle states for background music and sound effects.</li>
     </ul>
     <p>
-      The game's local-storage function does not send this game progress and settings off your device. Separate processing by advertising services is described in the "Advertising, data and consent" section. Uninstalling the app or clearing app storage removes locally stored game progress and settings.
+      The game's local-storage function does not send this game progress and settings off your device. Separate processing by advertising services and Play Games Services is described below. Uninstalling the app or clearing app storage removes locally stored game progress and settings.
     </p>
 
     <h2>5. Advertising and data sharing</h2>
@@ -122,7 +122,7 @@
 
     <h2>6. User Rights (GDPR / CCPA)</h2>
     <p>
-      Game progress and settings are stored locally on your device. For requests about data Google processes in connection with AdMob, please use Google's Privacy Policy and the privacy request routes described there. For questions about the game or our own processing, you can contact us.
+      Game progress and settings are stored locally on your device. For requests about data Google processes in connection with AdMob or Play Games Services, please use Google's Privacy Policy and the privacy request routes described there. For questions about the game or our own processing, you can contact us.
     </p>
 
     <h2>7. Support &amp; Contact</h2>
@@ -135,6 +135,7 @@
   </div>
 
 
+<section id="play-games-data-disclosure"><h2>Google Play Games Services and leaderboard</h2><p>The Google Play version of SoliTowers uses Google Play Games Services (PGS) to provide an optional online leaderboard. When Play Games is enabled in the game settings, the app may connect to your Google Play Games profile in the background when starting. The game sends earned scores to its leaderboard when the feature is enabled and platform authentication is available. Google may process the Play Games player identity (for example, gamertag and avatar), gameplay scores, SDK usage and diagnostic data. Depending on your Play Games profile visibility, other players may see your leaderboard results. According to Google, data is encrypted in transit. AppsMakerDeluxe uses this data to provide and improve game features, not for advertising. You can disable Play Games in the SoliTowers settings; local gameplay remains available without signing in. Play Games data that Google stores for this game can be managed and deleted through your Play Games profile. More information: <a href="https://developer.android.com/games/pgs/data-collection">Google Play Games data collection</a> and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p></section>
 <section id="admob-data-disclosure"><h2>Advertising, data and consent (Google AdMob)</h2><p>Updated 8 December 2026. The Google Play Free version of SoliTowers displays ads through Google AdMob. The Google Mobile Ads SDK may collect and share data such as approximate location derived from IP address, app interactions, diagnostics, and device/account identifiers. These data are used for advertising, analytics, and fraud prevention. Google states that data are encrypted in transit. Google's User Messaging Platform (UMP) manages applicable consent choices. See Google's <a href="https://policies.google.com/privacy">Privacy Policy</a> and the <a href="https://appsmakerdeluxe.com/solitowers-terms/">Terms of Use</a>.</p></section>
 </main>
 

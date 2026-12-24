@@ -65,7 +65,7 @@
   <!-- Content Cards -->
   <div class="card">
     <h1>Datenschutzerklärung</h1>
-    <p class="lead">Spielstände und Einstellungen werden lokal auf Ihrem Smartphone gespeichert. Die kostenlose Google-Play-Version zeigt Werbung über Google AdMob und benötigt Netzwerkzugriff für Anzeigen und Einwilligung; Details zur SDK-Datenverarbeitung stehen unten.</p>
+    <p class="lead">Spielstände und Einstellungen werden lokal auf Ihrem Smartphone gespeichert. Die kostenlose Google-Play-Version nutzt Netzwerkzugriff für Anzeigen und Einwilligung sowie die optionale Online-Bestenliste über Google Play Games Services; Details zur SDK-Datenverarbeitung stehen unten.</p>
 
     <div class="meta-box">
       <strong>App-Name:</strong> SoliTowers: Tropics (SoliTowers)<br>
@@ -84,10 +84,10 @@
 
     <h2>2. Datenverarbeitung durch das Spiel und durch Werbedienste</h2>
     <p>
-      SoliTowers selbst hat keine Benutzerkonten und speichert Spielstände und Einstellungen lokal auf Ihrem Gerät. Die kostenlose Google-Play-Version bindet Google AdMob und Googles User Messaging Platform (UMP) ein. Diese SDKs können die unten beschriebenen Werbe-, Einwilligungs- und Diagnosedaten verarbeiten. Deshalb gilt die Aussage zur lokalen Speicherung nicht für Daten, die Google im Zusammenhang mit Werbung verarbeitet.
+      SoliTowers selbst hat keine eigenen Benutzerkonten und speichert Spielstände und Einstellungen lokal auf Ihrem Gerät. Die kostenlose Google-Play-Version bindet Google AdMob und Googles User Messaging Platform (UMP) ein. Diese SDKs können die unten beschriebenen Werbe-, Einwilligungs- und Diagnosedaten verarbeiten. Die Aussage zur lokalen Speicherung gilt nicht für Daten, die Google im Zusammenhang mit Werbung oder Play Games Services verarbeitet.
     </p>
     <ul>
-      <li>Es gibt keine Benutzerregistrierung, keinen Login und keine Verknüpfung mit sozialen Netzwerken.</li>
+      <li>Es gibt keine eigene SoliTowers-Benutzerregistrierung. Die optionale Plattformanmeldung erfolgt über Google Play Games Services; siehe unten.</li>
       <li>Das Spiel fragt keine GPS-Standortberechtigung ab und verwendet keine Benutzerregistrierung.</li>
       <li>Das Spiel verwendet kein separates Firebase-Analytics-, Crashlytics- oder Facebook-SDK.</li>
       <li>Google AdMob kann Werbe-ID oder andere Geräte-/Konto-Kennungen sowie ungefähre, aus der IP-Adresse abgeleitete Standortdaten im Rahmen der SDK-Funktionen verarbeiten; Einzelheiten stehen im Abschnitt „Werbung, Daten und Einwilligung“.</li>
@@ -98,7 +98,7 @@
       Die App ist so konzipiert, dass sie <strong>keinerlei riskante oder sensible Android-Berechtigungen</strong> benötigt:
     </p>
     <ul>
-      <li><strong>Internetberechtigung:</strong> Die kostenlose Google-Play-Version benötigt Internetzugriff für Google AdMob und Einwilligungsverwaltung. Das Spiel ist offline spielbar; Anzeigen und anzeigebezogene Daten werden wie unten beschrieben verarbeitet.</li>
+      <li><strong>Internetberechtigung:</strong> Die kostenlose Google-Play-Version benötigt Internetzugriff für Google AdMob, Einwilligungsverwaltung und bei Nutzung der Online-Bestenliste für Google Play Games Services. Das Spiel ist offline spielbar; Anzeigen und anzeigebezogene Daten werden wie unten beschrieben verarbeitet.</li>
       <li><strong>Kein Zugriff auf persönliche Dateien:</strong> Die App greift weder auf Kontakte, Fotos, Medien noch auf den externen Speicher zu.</li>
       <li><strong>Optional Vibration / Haptik:</strong> Zur Erzeugung von angenehmem taktilem Feedback beim Antippen und Abräumen von Spielkarten.</li>
     </ul>
@@ -112,7 +112,7 @@
       <li><strong>Audio-Einstellungen:</strong> Lautstärke- und Stummschaltungsoptionen für Hintergrundmusik und Soundeffekte.</li>
     </ul>
     <p>
-      Diese Spielstände und Einstellungen verlassen durch die lokale Speicherfunktion des Spiels nicht Ihr Endgerät. Die separate Verarbeitung durch Werbedienste ist im Abschnitt „Werbung, Daten und Einwilligung“ beschrieben. Durch die Deinstallation der App oder das Löschen der App-Daten über die Android-Systemeinstellungen werden die lokal gespeicherten Spielstände und Einstellungen entfernt.
+      Diese Spielstände und Einstellungen verlassen durch die lokale Speicherfunktion des Spiels nicht Ihr Endgerät. Die separate Verarbeitung durch Werbedienste und Play Games Services wird unten beschrieben. Durch die Deinstallation der App oder das Löschen der App-Daten über die Android-Systemeinstellungen werden die lokal gespeicherten Spielstände und Einstellungen entfernt.
     </p>
 
     <h2>5. Werbung und Datenweitergabe</h2>
@@ -120,7 +120,7 @@
 
     <h2>6. Rechte der Nutzer (DSGVO)</h2>
     <p>
-      Spielstände und Einstellungen werden lokal auf Ihrem Gerät gespeichert. Für Anfragen zu Daten, die Google im Zusammenhang mit AdMob verarbeitet, nutzen Sie bitte Googles Datenschutzerklärung und die dort beschriebenen Datenschutz- und Anfragewege. Für Fragen zum Spiel oder zu unserer eigenen Verarbeitung können Sie uns kontaktieren.
+      Spielstände und Einstellungen werden lokal auf Ihrem Gerät gespeichert. Für Anfragen zu Daten, die Google im Zusammenhang mit AdMob oder Play Games Services verarbeitet, nutzen Sie bitte Googles Datenschutzerklärung und die dort beschriebenen Datenschutz- und Anfragewege. Für Fragen zum Spiel oder zu unserer eigenen Verarbeitung können Sie uns kontaktieren.
     </p>
 
     <h2>7. Support &amp; Kontakt</h2>
@@ -137,6 +137,7 @@
 
 
 
+<section id="play-games-data-disclosure"><h2>Google Play Games Services und Bestenliste</h2><p>SoliTowers verwendet in der Google-Play-Version Google Play Games Services (PGS), um die optionale Online-Bestenliste bereitzustellen. Wenn Play Games in den Spieleinstellungen aktiviert ist, kann sich die App beim Start im Hintergrund mit deinem Google-Play-Games-Profil verbinden. Das Spiel übermittelt erzielte Spielpunktestände an die Bestenliste, sofern die Funktion aktiviert und die Plattformanmeldung verfügbar ist. Google kann dabei die Play-Games-Spieleridentität (z. B. Spielername und Avatar), Spielpunktestände, SDK-Nutzungs- und Diagnosedaten verarbeiten. Je nach Sichtbarkeitseinstellung deines Play-Games-Profils können andere Spieler deine Bestenlistenergebnisse sehen. Die Datenübertragung erfolgt laut Google verschlüsselt. Die Daten werden zur Bereitstellung und Verbesserung der Spielfunktionen genutzt, nicht durch AppsMakerDeluxe für Werbung. Du kannst Play Games in den SoliTowers-Einstellungen deaktivieren; der lokale Spielmodus bleibt ohne Anmeldung nutzbar. Von Google zu diesem Spiel gespeicherte Play-Games-Daten kannst du über dein Play-Games-Profil verwalten und löschen. Weitere Informationen: <a href="https://developer.android.com/games/pgs/data-collection?hl=de">Google Play Games – Datenverarbeitung</a> und <a href="https://policies.google.com/privacy">Google-Datenschutzerklärung</a>.</p></section>
 <section id="admob-data-disclosure"><h2>Werbung, Daten und Einwilligung (Google AdMob) / Advertising, data and consent (Google AdMob)</h2><p>Stand: 8. Dezember 2026. Die kostenlose Google-Play-Version von SoliTowers zeigt Werbung über Google AdMob. Das Google Mobile Ads SDK kann Daten wie den ungefähren Standort aus der IP-Adresse, App-Interaktionen, Diagnosedaten sowie Geräte- und Konto-IDs erheben und mit Google teilen. Diese Daten werden für Werbung, Analyse und Betrugsprävention verwendet. Google gibt an, dass die Übertragung verschlüsselt erfolgt. Googles User Messaging Platform (UMP) verwaltet die anwendbaren Einwilligungsoptionen. Weitere Informationen: <a href="https://policies.google.com/privacy">Googles Datenschutzerklärung</a> und <a href="https://appsmakerdeluxe.com/solitowers-terms/">Nutzungsbedingungen</a>.</p><p>Updated 8 December 2026. The Google Play Free version of SoliTowers displays ads through Google AdMob. The Google Mobile Ads SDK may collect and share data such as approximate location derived from IP address, app interactions, diagnostics, and device/account identifiers. These data are used for advertising, analytics, and fraud prevention. Google states that data are encrypted in transit. Google's User Messaging Platform (UMP) manages applicable consent choices. See Google's <a href="https://policies.google.com/privacy">Privacy Policy</a> and the <a href="https://appsmakerdeluxe.com/solitowers-terms/">Terms of Use</a>.</p></section>
 </main>
 
