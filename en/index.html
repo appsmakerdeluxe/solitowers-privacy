@@ -57,7 +57,7 @@
       <div class="trust-icon">💾</div>
       <div>
         <div class="trust-title">Local Game Data</div>
-        <div class="trust-desc">High scores and sound preferences stay solely on your device.</div>
+        <div class="trust-desc">High scores and sound preferences are stored locally. Android backup and the optional online leaderboard are described below.</div>
       </div>
     </div>
   </section>
@@ -107,14 +107,14 @@
 
     <h2>4. Local Storage of Game Progress &amp; Settings</h2>
     <p>
-      All game-related state is saved strictly on your local device within the app's sandboxed storage:
+      Game progress and preferences are stored within the app's sandboxed storage on your device:
     </p>
     <ul>
       <li><strong>Game Progress &amp; High Scores:</strong> Current score, streak counters, and winning records.</li>
       <li><strong>Audio Settings:</strong> Volume and mute toggle states for background music and sound effects.</li>
     </ul>
     <p>
-      The game's local-storage function does not send this game progress and settings off your device. Separate processing by advertising services and Play Games Services is described below. Uninstalling the app or clearing app storage removes locally stored game progress and settings.
+      The game does not upload locally stored progress and preferences to a studio server. Depending on Android backup and device transfer settings, Android may include local game progress and preferences in a system backup or device transfer; the configured backup service may process the backup. AppsMakerDeluxe operates no backup server. Separate processing by advertising services and Play Games Services is described below. Uninstalling the app or clearing storage removes local data; existing system backups and Play Games data must be managed separately.
     </p>
 
     <h2>5. Advertising and data sharing</h2>
